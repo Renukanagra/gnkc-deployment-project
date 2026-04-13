@@ -1,0 +1,53 @@
+:root {
+  background-color: #f0f2f5;
+  color: #1c1e21;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5%;
+  background: #2c3e50;
+  color: white;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.hero-section {
+  padding: 60px 20px;
+  background: white;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.skill-card {
+  background: #3498db;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-links {
+    font-size: 14px;
+  }
+}
